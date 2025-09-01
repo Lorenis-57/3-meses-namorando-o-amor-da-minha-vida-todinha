@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>O Amor da Minha Vida — Exposição</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff1f6;--card:#fff;--text:#241b2e;--muted:#6b6170}
+*{box-sizing:border-box}body{margin:0;font-family:Poppins,system-ui,Segoe UI,Roboto,Arial;background:var(--bg);color:var(--text)}
+.header{padding:48px 20px;text-align:center}
+.header h1{margin:0;font-size:32px}
+.header p{margin:8px 0 0;color:var(--muted)}
+.controls{margin-top:14px;display:flex;gap:8px;justify-content:center;align-items:center}
+.btn{padding:10px 14px;border-radius:12px;border:0;background:#ff7ab6;color:white;font-weight:600;cursor:pointer}
+.container{max-width:1100px;margin:24px auto;padding:0 18px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
+.card{background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.08);display:flex;flex-direction:column}
+.media{width:100%;aspect-ratio:4/5;overflow:hidden;background:#eee}
+.media img{width:100%;height:100%;object-fit:cover;display:block}
+.caption{padding:10px 12px;font-size:14px;color:var(--muted)}
+footer{text-align:center;padding:20px;color:var(--muted)}
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;padding:20px;z-index:999}
+.lightbox.open{display:flex} .lightbox img{max-width:95vw;max-height:85vh;border-radius:10px}
+.closeLb{position:fixed;top:18px;right:18px;padding:8px 10px;border-radius:8px;background:#fff;border:0;cursor:pointer}
+@media(max-width:600px){.header h1{font-size:22px}}
+</style>
+</head>
+<body>
+<header class="header">
+  <h1>Exposição: O Amor da Minha Vida ❤️</h1>
+  <p>Uma coleção de fotos e memórias — toque para ouvir a trilha.</p>
+  <div class="controls">
+    <button id="play" class="btn">▶️ Tocar música</button>
+    <button id="pause" class="btn" style="background:#ccc;color:#222" disabled>⏸️ Pausar</button>
+  </div>
+</header>
+<main class="container">
+  <section class="gallery" id="gallery">
+
+<article class="card"><a href="assets/img/aliancas.jpg" data-lightbox class="media"><img src="assets/img/aliancas.jpg" alt="Ela é a minha melhor escolha"></a><div class="caption">Ela é a minha melhor escolha</div></article>
+<article class="card"><a href="assets/img/apanhei.jpg" data-lightbox class="media"><img src="assets/img/apanhei.jpg" alt="Ela é muito talentosa"></a><div class="caption">Ela é muito talentosa</div></article>
+<article class="card"><a href="assets/img/aqueles-olhos.jpg" data-lightbox class="media"><img src="assets/img/aqueles-olhos.jpg" alt=""></a><div class="caption"></div></article>
+<article class="card"><a href="assets/img/beijinhos.jpg" data-lightbox class="media"><img src="assets/img/beijinhos.jpg" alt="Ela é a minha companheira pra tudo"></a><div class="caption">Ela é a minha companheira pra tudo</div></article>
+<article class="card"><a href="assets/img/biquinhos.jpg" data-lightbox class="media"><img src="assets/img/biquinhos.jpg" alt=""></a><div class="caption"></div></article>
+<article class="card"><a href="assets/img/brownie.jpg" data-lightbox class="media"><img src="assets/img/brownie.jpg" alt="Ela torna a minha vida mais doce"></a><div class="caption">Ela torna a minha vida mais doce</div></article>
+<article class="card"><a href="assets/img/cabelo-da-minha-mulher.jpg" data-lightbox class="media"><img src="assets/img/cabelo-da-minha-mulher.jpg" alt="Além de linda tem um cabelo maravilhosooo"></a><div class="caption">Além de linda tem um cabelo maravilhosooo</div></article>
+<article class="card"><a href="assets/img/caos.jpg" data-lightbox class="media"><img src="assets/img/caos.jpg" alt="Ela é a pessoa mais divertida do mundo"></a><div class="caption">Ela é a pessoa mais divertida do mundo</div></article>
+<article class="card"><a href="assets/img/cara-de-vila.jpg" data-lightbox class="media"><img src="assets/img/cara-de-vila.jpg" alt="Ela realmente é uma tremenda duma G-O-S-T-O-S-A"></a><div class="caption">Ela realmente é uma tremenda duma G-O-S-T-O-S-A</div></article>
+<article class="card"><a href="assets/img/cheirinho.jpg" data-lightbox class="media"><img src="assets/img/cheirinho.jpg" alt="Ela é tudo o que eu sempre sonhei"></a><div class="caption">Ela é tudo o que eu sempre sonhei</div></article>
+<article class="card"><a href="assets/img/eu-gravida.jpg" data-lightbox class="media"><img src="assets/img/eu-gravida.jpg" alt="Ela mudou minha forma de pensar e criamos sonhos juntas"></a><div class="caption">Ela mudou minha forma de pensar e criamos sonhos juntas</div></article>
+<article class="card"><a href="assets/img/flores.jpg" data-lightbox class="media"><img src="assets/img/flores.jpg" alt="Ela tem um bom coração"></a><div class="caption">Ela tem um bom coração</div></article>
+<article class="card"><a href="assets/img/girls-night.jpg" data-lightbox class="media"><img src="assets/img/girls-night.jpg" alt="Ela cuida de mim"></a><div class="caption">Ela cuida de mim</div></article>
+<article class="card"><a href="assets/img/gsts.jpg" data-lightbox class="media"><img src="assets/img/gsts.jpg" alt="Ela me faz sentir bem"></a><div class="caption">Ela me faz sentir bem</div></article>
+<article class="card"><a href="assets/img/linguass.jpg" data-lightbox class="media"><img src="assets/img/linguass.jpg" alt="Ela é minha melhor amiga"></a><div class="caption">Ela é minha melhor amiga</div></article>
+<article class="card"><a href="assets/img/mamacita.jpg" data-lightbox class="media"><img src="assets/img/mamacita.jpg" alt="Ela vai ser uma excelente mãe (dos nossos filhos)"></a><div class="caption">Ela vai ser uma excelente mãe (dos nossos filhos)</div></article>
+<article class="card"><a href="assets/img/meu-abrigo.jpg" data-lightbox class="media"><img src="assets/img/meu-abrigo.jpg" alt="Ela é meu refúgio"></a><div class="caption">Ela é meu refúgio</div></article>
+<article class="card"><a href="assets/img/meu-nenem.jpg" data-lightbox class="media"><img src="assets/img/meu-nenem.jpg" alt="Ela é o bebezinho mais lindo e fofo do mundo inteirooo"></a><div class="caption">Ela é o bebezinho mais lindo e fofo do mundo inteirooo</div></article>
+<article class="card"><a href="assets/img/minha-alegria.jpg" data-lightbox class="media"><img src="assets/img/minha-alegria.jpg" alt="Ela me faz feliz"></a><div class="caption">Ela me faz feliz</div></article>
+<article class="card"><a href="assets/img/minha-mulher-gotica.jpg" data-lightbox class="media"><img src="assets/img/minha-mulher-gotica.jpg" alt="Ela é o amor da minha vida todinha"></a><div class="caption">Ela é o amor da minha vida todinha</div></article>
+<article class="card"><a href="assets/img/mo-paz.jpg" data-lightbox class="media"><img src="assets/img/mo-paz.jpg" alt=""></a><div class="caption"></div></article>
+<article class="card"><a href="assets/img/mulherao-perfil.jpg" data-lightbox class="media"><img src="assets/img/mulherao-perfil.jpg" alt="Tudo nela é simplesmente perfeito"></a><div class="caption">Tudo nela é simplesmente perfeito</div></article>
+<article class="card"><a href="assets/img/noivas.jpg" data-lightbox class="media"><img src="assets/img/noivas.jpg" alt="Ela é a minha futura esposa hehehe"></a><div class="caption">Ela é a minha futura esposa hehehe</div></article>
+<article class="card"><a href="assets/img/sexy.jpg" data-lightbox class="media"><img src="assets/img/sexy.jpg" alt="Bonita é pouco pra se referir a beleza divina que essa mulher temmm"></a><div class="caption">Bonita é pouco pra se referir a beleza divina que essa mulher temmm</div></article>
+<article class="card"><a href="assets/img/slk-q-delicia.jpg" data-lightbox class="media"><img src="assets/img/slk-q-delicia.jpg" alt="Primeiramente que ela é uma tremenda duma gostosa né..."></a><div class="caption">Primeiramente que ela é uma tremenda duma gostosa né...</div></article>
+<article class="card"><a href="assets/img/sorriso.jpg" data-lightbox class="media"><img src="assets/img/sorriso.jpg" alt=""></a><div class="caption"></div></article>
+
+  </section>
+</main>
+<footer>Feito com ❤ — <span id="year"></span></footer>
+
+<audio id="bg" preload="auto" loop>
+
+  <source src="assets/audio/musica.mp3" type="audio/mpeg">
+
+  Seu navegador não suporta áudio.
+</audio>
+
+<div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="Visualização">
+  <button class="closeLb" id="closeLb">✖</button>
+  <img id="lbImg" alt="">
+</div>
+
+<script>
+const audio = document.getElementById('bg');
+const play = document.getElementById('play');
+const pause = document.getElementById('pause');
+const setUI = (p)=>{ play.textContent = p ? '🔊 Tocando…' : '▶️ Tocar música'; pause.disabled = !p; }
+play.addEventListener('click', async ()=>{ try{ await audio.play(); setUI(true); localStorage.setItem('bgm','on')}catch(e){alert('Toque na tela para permitir o áudio.')}})
+pause.addEventListener('click', ()=>{ audio.pause(); setUI(false); localStorage.setItem('bgm','off') })
+document.addEventListener('DOMContentLoaded', ()=>{ const pref=localStorage.getItem('bgm'); if(pref==='on'){audio.muted=true; audio.play().then(()=>{document.addEventListener('click', ()=>audio.muted=false,{once:true})}).catch(()=>{}); setUI(true)} document.getElementById('year').textContent = new Date().getFullYear(); })
+
+// Lightbox
+const lb = document.getElementById('lb'); const lbImg = document.getElementById('lbImg');
+document.querySelectorAll('[data-lightbox]').forEach(a=>a.addEventListener('click', e=>{ e.preventDefault(); lbImg.src = a.href; lb.classList.add('open'); }));
+document.getElementById('closeLb').addEventListener('click', ()=>lb.classList.remove('open'));
+lb.addEventListener('click', (e)=>{ if(e.target===lb) lb.classList.remove('open'); });
+document.addEventListener('keydown', (e)=>{ if(e.key==='Escape') lb.classList.remove('open'); });
+</script>
+</body>
+</html>
